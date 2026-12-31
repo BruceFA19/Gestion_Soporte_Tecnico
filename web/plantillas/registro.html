@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crear cuenta · Banco Andino</title>
+  <link rel="stylesheet" href="/assets/estilos.css">
+  <script defer src="/assets/app.js"></script>
+</head>
+<body>
+  <div class="auth-bg">
+    <div class="auth-glow g1"></div>
+    <div class="auth-glow g2"></div>
+    <div class="auth-top">
+      <span class="logo-shield">A</span>
+      <span>BANCO ANDINO <small>TECH SUPPORT</small></span>
+    </div>
+    <main class="register-center">
+      <section class="auth-card wide">
+        <span class="overline">PORTAL DEL SOLICITANTE</span>
+        <h2>Crear cuenta</h2>
+        <p class="muted">
+          Los técnicos y administradores son dados de alta por personal autorizado.
+        </p>
+        {{AVISO}}
+        <form action="/registro" method="post" class="form-grid">
+          <label>Nombre<input type="text" name="nombre" required placeholder="Nombre"></label>
+          <label>Apellido<input type="text" name="apellido" required placeholder="Apellido"></label>
+          <label>Cédula<input type="text" name="cedula" required placeholder="Cédula"></label>
+          <label>Usuario de red<input type="text" name="usuario" required placeholder="Usuario de red"></label>
+          <label class="full">Departamento
+            <select name="departamento" required>
+              <option value="">Selecciona tu agencia / departamento</option>
+              {{DEPARTAMENTOS}}
+            </select>
+          </label>
+          <label>Contraseña (mínimo 8 caracteres)
+            <input type="password" name="clave" required minlength="8" placeholder="Contraseña">
+          </label>
+          <label>Confirmar contraseña
+            <input type="password" name="confirmar" required minlength="8" placeholder="Confirmar contraseña">
+          </label>
+          <button class="btn btn-primary full" type="submit">Crear cuenta →</button>
+        </form>
+        <p class="auth-bottom"><a href="/login">← Volver a iniciar sesión</a></p>
+      </section>
+    </main>
+    <footer class="auth-footer">© 2026 Banco Andino · Prototipo académico · Uso local</footer>
+  </div>
+</body>
+</html>
