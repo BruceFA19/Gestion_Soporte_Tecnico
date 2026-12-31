@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Iniciar sesión · Banco Andino</title>
+  <link rel="stylesheet" href="/assets/estilos.css">
+  <script defer src="/assets/app.js"></script>
+</head>
+<body>
+  <div class="auth-bg">
+    <div class="auth-glow g1"></div>
+    <div class="auth-glow g2"></div>
+
+    <div class="auth-top">
+      <span class="logo-shield">A</span>
+      <span>BANCO ANDINO <small>GESTIÓN INTERNA · SOPORTE TI</small></span>
+    </div>
+
+    <main class="auth-center">
+      <div class="auth-visual">
+        <span class="overline light">PLATAFORMA DE SOPORTE EMPRESARIAL</span>
+        <h1>La tecnología que sostiene cada operación.</h1>
+        <p>Una manera más clara, ágil y segura de gestionar incidencias y requerimientos de todas las agencias.</p>
+        <div class="auth-features">
+          <span>✦ Gestión centralizada</span>
+          <span>✦ Prioridad inteligente</span>
+          <span>✦ Seguimiento SLA</span>
+        </div>
+      </div>
+
+      <section class="auth-card">
+        <div class="mini-logo">A</div>
+        <span class="overline">BIENVENIDO DE NUEVO</span>
+        <h2>Iniciar sesión</h2>
+        <p class="muted">Ingresa con tu usuario de red bancaria.</p>
+
+        {{AVISO}}
+
+        <form action="/login" method="post" class="form-stack">
+          <label>
+            Usuario de red
+            <input name="usuario" autocomplete="username" placeholder="Ej. admin" required autofocus>
+          </label>
+          <label>
+            Contraseña
+            <span class="password-wrap">
+              <input id="password" name="clave" type="password" autocomplete="current-password"
+                     placeholder="Ingresa tu contraseña" required>
+              <button type="button" class="eye-btn" data-password="password"
+                      aria-label="Mostrar contraseña">◉</button>
+            </span>
+          </label>
+          <button class="btn btn-primary btn-full" type="submit">
+            Ingresar al sistema <span>→</span>
+          </button>
+        </form>
+
+        <div class="auth-bottom">
+          <span>¿Aún no tienes cuenta?</span>
+          <a href="/registro">Crear cuenta de solicitante</a>
+        </div>
+
+        <div class="demo-credentials">
+          <strong>ACCESOS DE DEMOSTRACIÓN</strong>
+          <div><code>admin</code><span>Administrador</span></div>
+          <div><code>cmora</code><span>Técnico</span></div>
+          <div><code>atorres</code><span>Solicitante</span></div>
+          <small>
+            Clave admin: <b>Admin2026</b> · Clave de los otros: <b>Demo2026</b>
+          </small>
+        </div>
+      </section>
+    </main>
+
+    <footer class="auth-footer">© 2026 Banco Andino · Prototipo académico · Uso local</footer>
+  </div>
+</body>
+</html>

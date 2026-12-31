@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>{{TITLE}} · Banco Andino</title>
+  <link rel="stylesheet" href="/assets/estilos.css">
+  <script defer src="/assets/app.js"></script>
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="/inicio">
+        <span class="brand-symbol">A</span>
+        <span>
+          <b>BANCO ANDINO</b>
+          <small>TECH SUPPORT</small>
+        </span>
+      </a>
+      {{NAV}}
+      <div class="sidebar-help">
+        <span class="help-gem">✧</span>
+        <b>Centro de soporte</b>
+        <p>Arquitectura Java + estructuras de datos reales.</p>
+        <span class="help-tag">PROTOTIPO ACADÉMICO</span>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu" type="button" aria-label="Abrir menú"
+                  id="menuToggle">☰</button>
+          <div class="breadcrumb">
+            Banco Andino <span>/</span> <b>{{TITLE}}</b>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <span class="connection"><i></i> Sistema operativo</span>
+          <a class="top-profile" href="/perfil">
+            <span class="top-user">
+              <b>{{USER}}</b>
+              <small>{{ROL}}</small>
+            </span>
+            <span class="avatar">{{INITIALS}}</span>
+          </a>
+          <form method="post" action="/logout">
+            {{CSRF}}
+            <button class="logout-btn" title="Cerrar sesión" aria-label="Cerrar sesión">↪</button>
+          </form>
+        </div>
+      </header>
+
+      <main class="content">
+        {{BODY}}
+      </main>
+      <footer class="footer">
+        © 2026 Banco Andino <span>·</span> Gestión de soporte técnico
+        <span>·</span> Prototipo universitario
+      </footer>
+    </div>
+    <div class="sidebar-shade" id="sidebarShade"></div>
+  </div>
+</body>
+</html>

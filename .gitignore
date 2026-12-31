@@ -1,5 +1,7 @@
-   bin/
-   *.class
-   .vscode/
+bin/
+out/
+build/
+data/
+*.class
+.vscode/
 /nbproject/private/
-/build/
